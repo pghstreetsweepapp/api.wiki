@@ -11,7 +11,7 @@ conda create -n sweep_env python=3.6
 ```
 Activate the virtual environment. If you ever deactivate the environment, this is also the command you will use to reactive it.
 ```
-source activate flask_venv
+source activate sweep_env
 ```
 You could also run 
 ```
