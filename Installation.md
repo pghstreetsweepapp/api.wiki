@@ -9,10 +9,6 @@ I chose to use python 3.6 since it is the most stable version of python. There a
 ```
 conda create -n sweep_env python=3.6
 ```
-Install Flask in virtual environment
-```
-conda install -n sweep_env flask
-```
 Activate the virtual environment. If you ever deactivate the environment, this is also the command you will use to reactive it.
 ```
 source activate flask_venv
