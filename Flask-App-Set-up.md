@@ -33,11 +33,20 @@ git clone https://github.com/pghstreetsweepapp/api.git
 ```
 cd into the api directory
 
-## Step 3: Run the Flask app
+## Step 3: Install required packages
+Run the following command:
+```
+pip install -r requirements.txt
+```
+
+## Step 4: Configure Account Credentials
+Place the serviceAccountCredentials.json in the credentials directory. This will be emailed to you. This contains all of the log in/connection credentials for our firebase. Don't share these publicly. The credentials directory is already in the .gitignore
+
+## Step 5: Run the Flask app
 From the api directory, run the following command:
 ```
 python app.py
 ```
 
-## Step 4: View application on local host
+## Step 6: View application on local host
 In your browser, go to localhost:5000
